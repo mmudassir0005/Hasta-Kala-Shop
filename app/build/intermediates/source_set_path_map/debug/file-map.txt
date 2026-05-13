@@ -1,0 +1,68 @@
+com.hastakala.shop.app-lifecycle-viewmodel-savedstate-2.7.0-0 C:\Users\mmuda\.gradle\caches\8.13\transforms\01c7daa1360ff52807bbfda77c6ab8bc\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.hastakala.shop.app-startup-runtime-1.1.1-1 C:\Users\mmuda\.gradle\caches\8.13\transforms\0bdeff56cb288444d20fa9a1f96711ab\transformed\startup-runtime-1.1.1\res
+com.hastakala.shop.app-ui-tooling-data-release-2 C:\Users\mmuda\.gradle\caches\8.13\transforms\10ec3e2618ce81b6ae63d6fb03657691\transformed\ui-tooling-data-release\res
+com.hastakala.shop.app-lifecycle-viewmodel-2.7.0-3 C:\Users\mmuda\.gradle\caches\8.13\transforms\1203014d26c4ba4a722bfb7b7eaa1612\transformed\lifecycle-viewmodel-2.7.0\res
+com.hastakala.shop.app-ui-geometry-release-4 C:\Users\mmuda\.gradle\caches\8.13\transforms\18f934028af43c15a10ffefe6b41da3f\transformed\ui-geometry-release\res
+com.hastakala.shop.app-room-ktx-2.6.1-5 C:\Users\mmuda\.gradle\caches\8.13\transforms\1b4812e43bc96775027849e25aa03e41\transformed\room-ktx-2.6.1\res
+com.hastakala.shop.app-lifecycle-livedata-core-2.7.0-6 C:\Users\mmuda\.gradle\caches\8.13\transforms\1c536393853c363c27ca4d160ef5bc5a\transformed\lifecycle-livedata-core-2.7.0\res
+com.hastakala.shop.app-lifecycle-viewmodel-compose-2.7.0-7 C:\Users\mmuda\.gradle\caches\8.13\transforms\1d6a778d4f815fc815e191ad080d91c7\transformed\lifecycle-viewmodel-compose-2.7.0\res
+com.hastakala.shop.app-sqlite-framework-2.4.0-8 C:\Users\mmuda\.gradle\caches\8.13\transforms\20790c3b441d79da3c3d537b9929156d\transformed\sqlite-framework-2.4.0\res
+com.hastakala.shop.app-material3-release-9 C:\Users\mmuda\.gradle\caches\8.13\transforms\25b0bbf6cef727aa5d294b51c915dc35\transformed\material3-release\res
+com.hastakala.shop.app-ui-tooling-release-10 C:\Users\mmuda\.gradle\caches\8.13\transforms\2ca6c4a0793696ba24d4793ddb21d85f\transformed\ui-tooling-release\res
+com.hastakala.shop.app-activity-ktx-1.8.2-11 C:\Users\mmuda\.gradle\caches\8.13\transforms\31173f55208120dff7ee43ef10bf92bf\transformed\activity-ktx-1.8.2\res
+com.hastakala.shop.app-firebase-common-20.4.2-12 C:\Users\mmuda\.gradle\caches\8.13\transforms\36b450faf916a8de13aed38e8c38cb09\transformed\firebase-common-20.4.2\res
+com.hastakala.shop.app-lifecycle-process-2.7.0-13 C:\Users\mmuda\.gradle\caches\8.13\transforms\37d2d836278e1833c3e8f45b324e2239\transformed\lifecycle-process-2.7.0\res
+com.hastakala.shop.app-animation-core-release-14 C:\Users\mmuda\.gradle\caches\8.13\transforms\46e75fe5864a5868cf1ac31f0bb541dc\transformed\animation-core-release\res
+com.hastakala.shop.app-sqlite-2.4.0-15 C:\Users\mmuda\.gradle\caches\8.13\transforms\471415c6b57600831d8810f1c0018776\transformed\sqlite-2.4.0\res
+com.hastakala.shop.app-ui-util-release-16 C:\Users\mmuda\.gradle\caches\8.13\transforms\4b2489f1a8853860db7557c33f4c0f86\transformed\ui-util-release\res
+com.hastakala.shop.app-room-runtime-2.6.1-17 C:\Users\mmuda\.gradle\caches\8.13\transforms\51c302f67a3b62d0ad9d1bec2a6891df\transformed\room-runtime-2.6.1\res
+com.hastakala.shop.app-material-icons-core-release-18 C:\Users\mmuda\.gradle\caches\8.13\transforms\5ef6d0bfb03185aeed03f5f90bd84a6b\transformed\material-icons-core-release\res
+com.hastakala.shop.app-navigation-compose-2.7.7-19 C:\Users\mmuda\.gradle\caches\8.13\transforms\6288ad9fd39f9dd7562ee3b73c3631e5\transformed\navigation-compose-2.7.7\res
+com.hastakala.shop.app-browser-1.4.0-20 C:\Users\mmuda\.gradle\caches\8.13\transforms\6d0ae0f7b8519c78bb2548704d9a40a1\transformed\browser-1.4.0\res
+com.hastakala.shop.app-customview-poolingcontainer-1.0.0-21 C:\Users\mmuda\.gradle\caches\8.13\transforms\7024edabeef8ac179a4d2d214517d01c\transformed\customview-poolingcontainer-1.0.0\res
+com.hastakala.shop.app-runtime-release-22 C:\Users\mmuda\.gradle\caches\8.13\transforms\70485f0c406208eaf563b3f146c46e86\transformed\runtime-release\res
+com.hastakala.shop.app-core-ktx-1.12.0-23 C:\Users\mmuda\.gradle\caches\8.13\transforms\718335c12f197005dbe854f7e258f47d\transformed\core-ktx-1.12.0\res
+com.hastakala.shop.app-foundation-layout-release-24 C:\Users\mmuda\.gradle\caches\8.13\transforms\7429df92453c28225cf31abe72a5b70b\transformed\foundation-layout-release\res
+com.hastakala.shop.app-coordinatorlayout-1.0.0-25 C:\Users\mmuda\.gradle\caches\8.13\transforms\75f982b28b54cbf471ef14f7e7a5be49\transformed\coordinatorlayout-1.0.0\res
+com.hastakala.shop.app-ui-tooling-preview-release-26 C:\Users\mmuda\.gradle\caches\8.13\transforms\764fd6bf6609f7b62a79f52e0ec503ee\transformed\ui-tooling-preview-release\res
+com.hastakala.shop.app-core-runtime-2.2.0-27 C:\Users\mmuda\.gradle\caches\8.13\transforms\7755d3d9d72a264a5e18e99494d80b51\transformed\core-runtime-2.2.0\res
+com.hastakala.shop.app-play-services-measurement-api-21.5.1-28 C:\Users\mmuda\.gradle\caches\8.13\transforms\7ce93430e308aba70300994964785523\transformed\play-services-measurement-api-21.5.1\res
+com.hastakala.shop.app-navigation-common-ktx-2.7.7-29 C:\Users\mmuda\.gradle\caches\8.13\transforms\7fc148365172da03a8696131ce306409\transformed\navigation-common-ktx-2.7.7\res
+com.hastakala.shop.app-lifecycle-viewmodel-ktx-2.7.0-30 C:\Users\mmuda\.gradle\caches\8.13\transforms\84588c18f528c8fa1e9b0ab72ec8edf5\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.hastakala.shop.app-savedstate-1.2.1-31 C:\Users\mmuda\.gradle\caches\8.13\transforms\87d4955bf88346bcd24f85909f351801\transformed\savedstate-1.2.1\res
+com.hastakala.shop.app-navigation-runtime-2.7.7-32 C:\Users\mmuda\.gradle\caches\8.13\transforms\89b32b8239fb9b2cfe3186e9276de95b\transformed\navigation-runtime-2.7.7\res
+com.hastakala.shop.app-play-services-base-18.0.1-33 C:\Users\mmuda\.gradle\caches\8.13\transforms\9386d510fe9b6b870119af97b0eae872\transformed\play-services-base-18.0.1\res
+com.hastakala.shop.app-runtime-saveable-release-34 C:\Users\mmuda\.gradle\caches\8.13\transforms\93dbfc1ff4a9efba87085c4f061b5d35\transformed\runtime-saveable-release\res
+com.hastakala.shop.app-navigation-runtime-ktx-2.7.7-35 C:\Users\mmuda\.gradle\caches\8.13\transforms\99fa7fc4c64478a5e3eb7a12add68495\transformed\navigation-runtime-ktx-2.7.7\res
+com.hastakala.shop.app-lifecycle-runtime-2.7.0-36 C:\Users\mmuda\.gradle\caches\8.13\transforms\9cbf8cf1d553497eb2cd851c845663ff\transformed\lifecycle-runtime-2.7.0\res
+com.hastakala.shop.app-activity-compose-1.8.2-37 C:\Users\mmuda\.gradle\caches\8.13\transforms\9d94cf2dbc19d8f8edcc3a83b828788b\transformed\activity-compose-1.8.2\res
+com.hastakala.shop.app-navigation-common-2.7.7-38 C:\Users\mmuda\.gradle\caches\8.13\transforms\a45e91e2c7391347c6ffdb1024a61919\transformed\navigation-common-2.7.7\res
+com.hastakala.shop.app-core-1.12.0-39 C:\Users\mmuda\.gradle\caches\8.13\transforms\a556baae36b254a6eacee0ab68268272\transformed\core-1.12.0\res
+com.hastakala.shop.app-ads-adservices-java-1.0.0-beta05-40 C:\Users\mmuda\.gradle\caches\8.13\transforms\a9695d8c9167a28416e89bbcef43716c\transformed\ads-adservices-java-1.0.0-beta05\res
+com.hastakala.shop.app-ui-test-manifest-1.6.1-41 C:\Users\mmuda\.gradle\caches\8.13\transforms\ac3f0d4f1529d124f9c312b3e98fdcd5\transformed\ui-test-manifest-1.6.1\res
+com.hastakala.shop.app-lifecycle-livedata-core-ktx-2.7.0-42 C:\Users\mmuda\.gradle\caches\8.13\transforms\acea4737c9b8c03fe6f16f4abdf2ecfb\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.hastakala.shop.app-lifecycle-runtime-ktx-2.7.0-43 C:\Users\mmuda\.gradle\caches\8.13\transforms\affe75f5285a30ccccb947cce9d35fdf\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.hastakala.shop.app-play-services-basement-18.1.0-44 C:\Users\mmuda\.gradle\caches\8.13\transforms\bfb75a2f7c208a5963b6571dcfbe1b29\transformed\play-services-basement-18.1.0\res
+com.hastakala.shop.app-savedstate-ktx-1.2.1-45 C:\Users\mmuda\.gradle\caches\8.13\transforms\c2a71ed04937d329d03e4ae9d60acdec\transformed\savedstate-ktx-1.2.1\res
+com.hastakala.shop.app-emoji2-1.3.0-46 C:\Users\mmuda\.gradle\caches\8.13\transforms\c5a8252a0574ae56b5b6882899f035e5\transformed\emoji2-1.3.0\res
+com.hastakala.shop.app-foundation-release-47 C:\Users\mmuda\.gradle\caches\8.13\transforms\ccf50f2bcb51674085cce9042f39f285\transformed\foundation-release\res
+com.hastakala.shop.app-profileinstaller-1.3.0-48 C:\Users\mmuda\.gradle\caches\8.13\transforms\d13bd43deb10c527e4619e97e7c34224\transformed\profileinstaller-1.3.0\res
+com.hastakala.shop.app-ads-adservices-1.0.0-beta05-49 C:\Users\mmuda\.gradle\caches\8.13\transforms\d74bab0f51611aeda46a4f1260c89a72\transformed\ads-adservices-1.0.0-beta05\res
+com.hastakala.shop.app-ui-text-release-50 C:\Users\mmuda\.gradle\caches\8.13\transforms\dac146a9a75c146c72e3bf972658078d\transformed\ui-text-release\res
+com.hastakala.shop.app-material-ripple-release-51 C:\Users\mmuda\.gradle\caches\8.13\transforms\db3ee51198df4e982ff94470d5f3227d\transformed\material-ripple-release\res
+com.hastakala.shop.app-activity-1.8.2-52 C:\Users\mmuda\.gradle\caches\8.13\transforms\e15c1373d3560b967dc3373d31494a31\transformed\activity-1.8.2\res
+com.hastakala.shop.app-material-icons-extended-release-53 C:\Users\mmuda\.gradle\caches\8.13\transforms\e1998a4a09afc7d21df7a6973dc3a071\transformed\material-icons-extended-release\res
+com.hastakala.shop.app-annotation-experimental-1.4.0-54 C:\Users\mmuda\.gradle\caches\8.13\transforms\e5f1798c0f2b2642897f45dcba40be60\transformed\annotation-experimental-1.4.0\res
+com.hastakala.shop.app-material-release-55 C:\Users\mmuda\.gradle\caches\8.13\transforms\e7ea6cb75532093136b5a896d4fe7e36\transformed\material-release\res
+com.hastakala.shop.app-ui-graphics-release-56 C:\Users\mmuda\.gradle\caches\8.13\transforms\e8ff97c66248cfcaca7d1c6fe9d55a08\transformed\ui-graphics-release\res
+com.hastakala.shop.app-ui-unit-release-57 C:\Users\mmuda\.gradle\caches\8.13\transforms\eab9fc5051db66d8c58d456d4312ba9c\transformed\ui-unit-release\res
+com.hastakala.shop.app-lifecycle-livedata-2.7.0-58 C:\Users\mmuda\.gradle\caches\8.13\transforms\efa034b97080347ce1274fcda8ba783a\transformed\lifecycle-livedata-2.7.0\res
+com.hastakala.shop.app-animation-release-59 C:\Users\mmuda\.gradle\caches\8.13\transforms\f55ea250ac0009087435092fb7c1263f\transformed\animation-release\res
+com.hastakala.shop.app-ui-release-60 C:\Users\mmuda\.gradle\caches\8.13\transforms\ff78b8f1d380d7c757a4f5e09970d88e\transformed\ui-release\res
+com.hastakala.shop.app-res-61 C:\Users\mmuda\Downloads\Android App Development using GenAI- Hasta-Kala Shop\app\build\generated\res\processDebugGoogleServices
+com.hastakala.shop.app-resValues-62 C:\Users\mmuda\Downloads\Android App Development using GenAI- Hasta-Kala Shop\app\build\generated\res\resValues\debug
+com.hastakala.shop.app-packageDebugResources-63 C:\Users\mmuda\Downloads\Android App Development using GenAI- Hasta-Kala Shop\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.hastakala.shop.app-packageDebugResources-64 C:\Users\mmuda\Downloads\Android App Development using GenAI- Hasta-Kala Shop\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.hastakala.shop.app-merged_res-65 C:\Users\mmuda\Downloads\Android App Development using GenAI- Hasta-Kala Shop\app\build\intermediates\merged_res\debug
+com.hastakala.shop.app-debug-66 C:\Users\mmuda\Downloads\Android App Development using GenAI- Hasta-Kala Shop\app\src\debug\res
+com.hastakala.shop.app-main-67 C:\Users\mmuda\Downloads\Android App Development using GenAI- Hasta-Kala Shop\app\src\main\res

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hasta-Kala Shop (ಹಸ್ತ-ಕಲಾ ಶಾಪ್)</string>
+    <string name="gcm_defaultSenderId" translatable="false">443995890281</string>
+    <string name="google_api_key" translatable="false">AIzaSyABVw51cOPeNLFqq9FoSBUfwRzaj5ZJQdc</string>
+    <string name="google_app_id" translatable="false">1:443995890281:android:a5377078db4fc96e2ff8f8</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyABVw51cOPeNLFqq9FoSBUfwRzaj5ZJQdc</string>
+    <string name="google_storage_bucket" translatable="false">hastakala-ecccd.firebasestorage.app</string>
+    <string name="price">Price per Unit (ಬೆಲೆ ಪ್ರತಿ ಯುನಿಟ್)</string>
+    <string name="project_id" translatable="false">hastakala-ecccd</string>
+    <string name="quantity">Quantity (ಪ್ರಮಾಣ)</string>
+    <string name="restock_warning">Time to make more! (ಹೆಚ್ಚು ಮಾಡಲು ಸಮಯ!)</string>
+    <string name="save_sale">Save Sale (ಮಾರಾಟ ಉಳಿಸಿ)</string>
+    <string name="select_color">Select Color/Design (ಬಣ್ಣ/ವಿನ್ಯಾಸ ಆಯ್ಕೆಮಾಡಿ)</string>
+    <string name="select_product">Select Product (ಉತ್ಪನ್ನ ಆಯ್ಕೆಮಾಡಿ)</string>
+    <string name="stock_left">left (ಉಳಿದಿದೆ)</string>
+    <string name="this_month">This Month (ಈ ತಿಂಗಳು)</string>
+    <string name="this_week">This Week (ಈ ವಾರ)</string>
+    <string name="title_bill">Quick Bill (ತ್ವರಿತ ಬಿಲ್)</string>
+    <string name="title_chart">Best Seller (ಅತ್ಯುತ್ತಮ ಮಾರಾಟ)</string>
+    <string name="title_home">Dashboard (ಡ್ಯಾಶ್‌ಬೋರ್ಡ್)</string>
+    <string name="title_income">Income Log (ಆದಾಯ ಲಾಗ್)</string>
+    <string name="title_settings">Settings (ಸೆಟ್ಟಿಂಗ್ಸ್)</string>
+    <string name="title_stock">Stock Alert (ಸ್ಟಾಕ್ ಎಚ್ಚರಿಕೆ)</string>
+    <string name="total_earnings">Total Earnings (ಒಟ್ಟು ಗಳಿಕೆ)</string>
+    <string name="update_stock">Update Stock (ಸ್ಟಾಕ್ ನವೀಕರಿಸಿ)</string>
+    <style name="Theme.HastaKalaShop" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

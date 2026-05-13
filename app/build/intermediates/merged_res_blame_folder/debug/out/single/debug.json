@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.hastakala.shop.app-merged_res-66:/xml_backup_rules.xml.flat",
+        "source": "com.hastakala.shop.app-main-68:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.hastakala.shop.app-merged_res-66:/xml_data_extraction_rules.xml.flat",
+        "source": "com.hastakala.shop.app-main-68:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.hastakala.shop.app-merged_res-66:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.hastakala.shop.app-main-68:/mipmap-xxhdpi/ic_launcher.png"
+    }
+]

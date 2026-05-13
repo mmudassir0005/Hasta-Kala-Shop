@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಹಸ್ತ-ಕಲಾ ಶಾಪ್</string>
+    <string name="price">ಬೆಲೆ ಪ್ರತಿ ಯುನಿಟ್</string>
+    <string name="quantity">ಪ್ರಮಾಣ</string>
+    <string name="restock_warning">ಹೆಚ್ಚು ಮಾಡಲು ಸಮಯ!</string>
+    <string name="save_sale">ಮಾರಾಟ ಉಳಿಸಿ</string>
+    <string name="select_color">ಬಣ್ಣ/ವಿನ್ಯಾಸ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="select_product">ಉತ್ಪನ್ನ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="stock_left">ಉಳಿದಿದೆ</string>
+    <string name="this_month">ಈ ತಿಂಗಳು</string>
+    <string name="this_week">ಈ ವಾರ</string>
+    <string name="title_bill">ತ್ವರಿತ ಬಿಲ್</string>
+    <string name="title_chart">ಅತ್ಯುತ್ತಮ ಮಾರಾಟ</string>
+    <string name="title_home">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="title_income">ಆದಾಯ ಲಾಗ್</string>
+    <string name="title_settings">ಸೆಟ್ಟಿಂಗ್ಸ್</string>
+    <string name="title_stock">ಸ್ಟಾಕ್ ಎಚ್ಚರಿಕೆ</string>
+    <string name="total_earnings">ಒಟ್ಟು ಗಳಿಕೆ</string>
+    <string name="update_stock">ಸ್ಟಾಕ್ ನವೀಕರಿಸಿ</string>
+</resources>

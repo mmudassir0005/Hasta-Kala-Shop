@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "443995890281",
+    "project_id": "hastakala-ecccd",
+    "storage_bucket": "hastakala-ecccd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443995890281:android:a5377078db4fc96e2ff8f8",
+        "android_client_info": {
+          "package_name": "com.hastakala.shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABVw51cOPeNLFqq9FoSBUfwRzaj5ZJQdc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

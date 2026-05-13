@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">443995890281</string>
+    <string name="google_api_key" translatable="false">AIzaSyABVw51cOPeNLFqq9FoSBUfwRzaj5ZJQdc</string>
+    <string name="google_app_id" translatable="false">1:443995890281:android:a5377078db4fc96e2ff8f8</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyABVw51cOPeNLFqq9FoSBUfwRzaj5ZJQdc</string>
+    <string name="google_storage_bucket" translatable="false">hastakala-ecccd.firebasestorage.app</string>
+    <string name="project_id" translatable="false">hastakala-ecccd</string>
+</resources>

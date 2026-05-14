@@ -13,3 +13,13 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Google Services file
+google-services.json
+
+# Signing files
+*.jks
+*.keystore
+
+# Secrets
+secrets.properties
